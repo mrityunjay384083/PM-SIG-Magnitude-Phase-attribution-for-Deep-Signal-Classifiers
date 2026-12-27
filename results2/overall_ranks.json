@@ -1,0 +1,263 @@
+{
+ "cells": {
+  "coef_del|synthP": {
+   "pmsig": 1,
+   "mfirst": 2,
+   "pfirst": 4,
+   "cdig": 3,
+   "gxi": 5
+  },
+  "coef_del|synthM": {
+   "pmsig": 1,
+   "mfirst": 2,
+   "pfirst": 3,
+   "cdig": 4,
+   "gxi": 5
+  },
+  "coef_del|ECG5000": {
+   "pmsig": 2,
+   "mfirst": 1,
+   "pfirst": 4,
+   "cdig": 3,
+   "gxi": 5
+  },
+  "coef_del|bonn": {
+   "pmsig": 2,
+   "mfirst": 1,
+   "pfirst": 4,
+   "cdig": 3,
+   "gxi": 5
+  },
+  "coef_del|GunPoint": {
+   "pmsig": 1,
+   "mfirst": 3,
+   "pfirst": 4,
+   "cdig": 2,
+   "gxi": 5
+  },
+  "bin_del_sur|synthP": {
+   "pmsig": 2,
+   "mfirst": 3,
+   "pfirst": 4,
+   "cdig": 1,
+   "gxi": 5
+  },
+  "bin_del_sur|synthM": {
+   "pmsig": 1,
+   "mfirst": 2,
+   "pfirst": 4,
+   "cdig": 3,
+   "gxi": 5
+  },
+  "bin_del_sur|ECG5000": {
+   "pmsig": 2,
+   "mfirst": 3,
+   "pfirst": 4,
+   "cdig": 1,
+   "gxi": 5
+  },
+  "bin_del_sur|bonn": {
+   "pmsig": 3,
+   "mfirst": 1,
+   "pfirst": 4,
+   "cdig": 2,
+   "gxi": 5
+  },
+  "bin_del_sur|GunPoint": {
+   "pmsig": 3,
+   "mfirst": 2,
+   "pfirst": 4,
+   "cdig": 1,
+   "gxi": 5
+  },
+  "bin_del_zero|synthP": {
+   "pmsig": 4,
+   "mfirst": 5,
+   "pfirst": 3,
+   "cdig": 1,
+   "gxi": 2
+  },
+  "bin_del_zero|synthM": {
+   "pmsig": 3,
+   "mfirst": 2,
+   "pfirst": 4,
+   "cdig": 5,
+   "gxi": 1
+  },
+  "bin_del_zero|ECG5000": {
+   "pmsig": 2,
+   "mfirst": 4,
+   "pfirst": 3,
+   "cdig": 1,
+   "gxi": 5
+  },
+  "bin_del_zero|bonn": {
+   "pmsig": 5,
+   "mfirst": 3,
+   "pfirst": 4,
+   "cdig": 1,
+   "gxi": 2
+  },
+  "bin_del_zero|GunPoint": {
+   "pmsig": 3,
+   "mfirst": 1,
+   "pfirst": 4,
+   "cdig": 2,
+   "gxi": 5
+  },
+  "ctx_mean|synthP": {
+   "pmsig": 4,
+   "mfirst": 2,
+   "pfirst": 3,
+   "cdig": 1,
+   "gxi": 5
+  },
+  "ctx_mean|ECG5000": {
+   "pmsig": 1,
+   "mfirst": 2,
+   "pfirst": 3,
+   "cdig": 5,
+   "gxi": 4
+  },
+  "ctx_mean|bonn": {
+   "pmsig": 4,
+   "mfirst": 2,
+   "pfirst": 5,
+   "cdig": 1,
+   "gxi": 3
+  },
+  "ctx_mean|GunPoint": {
+   "pmsig": 1,
+   "mfirst": 3,
+   "pfirst": 2,
+   "cdig": 4,
+   "gxi": 5
+  },
+  "ctx_min|synthP": {
+   "pmsig": 4,
+   "mfirst": 2,
+   "pfirst": 3,
+   "cdig": 1,
+   "gxi": 5
+  },
+  "ctx_min|ECG5000": {
+   "pmsig": 1,
+   "mfirst": 2,
+   "pfirst": 3,
+   "cdig": 5,
+   "gxi": 4
+  },
+  "ctx_min|bonn": {
+   "pmsig": 1,
+   "mfirst": 4,
+   "pfirst": 2,
+   "cdig": 3,
+   "gxi": 5
+  },
+  "ctx_min|GunPoint": {
+   "pmsig": 1,
+   "mfirst": 2,
+   "pfirst": 3,
+   "cdig": 4,
+   "gxi": 5
+  },
+  "rho_stab|synthP": {
+   "pmsig": 4,
+   "mfirst": 2,
+   "pfirst": 5,
+   "cdig": 1,
+   "gxi": 3
+  },
+  "rho_stab|synthM": {
+   "pmsig": 3,
+   "mfirst": 2,
+   "pfirst": 5,
+   "cdig": 1,
+   "gxi": 4
+  },
+  "rho_stab|ECG5000": {
+   "pmsig": 3,
+   "mfirst": 1,
+   "pfirst": 4,
+   "cdig": 2,
+   "gxi": 5
+  },
+  "rho_stab|bonn": {
+   "pmsig": 3,
+   "mfirst": 2,
+   "pfirst": 5,
+   "cdig": 4,
+   "gxi": 1
+  },
+  "rho_stab|GunPoint": {
+   "pmsig": 3,
+   "mfirst": 5,
+   "pfirst": 1,
+   "cdig": 4,
+   "gxi": 2
+  },
+  "map_stab|synthP": {
+   "pmsig": 3,
+   "mfirst": 2,
+   "pfirst": 4,
+   "cdig": 1,
+   "gxi": 5
+  },
+  "map_stab|synthM": {
+   "pmsig": 3,
+   "mfirst": 1,
+   "pfirst": 4,
+   "cdig": 2,
+   "gxi": 5
+  },
+  "map_stab|ECG5000": {
+   "pmsig": 3,
+   "mfirst": 1,
+   "pfirst": 4,
+   "cdig": 2,
+   "gxi": 5
+  },
+  "map_stab|bonn": {
+   "pmsig": 3,
+   "mfirst": 1,
+   "pfirst": 4,
+   "cdig": 2,
+   "gxi": 5
+  },
+  "map_stab|GunPoint": {
+   "pmsig": 3,
+   "mfirst": 2,
+   "pfirst": 4,
+   "cdig": 1,
+   "gxi": 5
+  }
+ },
+ "overall": {
+  "pmsig": 2.515151515151515,
+  "mfirst": 2.212121212121212,
+  "pfirst": 3.6666666666666665,
+  "cdig": 2.3333333333333335,
+  "gxi": 4.2727272727272725
+ },
+ "criterion_balanced": {
+  "pmsig": 2.492857142857143,
+  "mfirst": 2.2214285714285715,
+  "pfirst": 3.6285714285714286,
+  "cdig": 2.371428571428571,
+  "gxi": 4.285714285714286
+ },
+ "last_count": {
+  "pmsig": 1,
+  "mfirst": 2,
+  "pfirst": 4,
+  "cdig": 3,
+  "gxi": 23
+ },
+ "first_count": {
+  "pmsig": 9,
+  "mfirst": 8,
+  "pfirst": 1,
+  "cdig": 13,
+  "gxi": 2
+ }
+}

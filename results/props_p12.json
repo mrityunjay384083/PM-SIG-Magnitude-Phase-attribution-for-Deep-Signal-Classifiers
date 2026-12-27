@@ -1,0 +1,42 @@
+{
+ "mag_only_m16": {
+  "compl_err_median": 0.047269851060403156,
+  "compl_err_max": 3.152942496589806,
+  "leak_max": 6.249717843512023e-14
+ },
+ "mag_only_m32": {
+  "compl_err_median": 0.019759899380891587,
+  "compl_err_max": 1.6595770560418337,
+  "leak_max": 5.292930028779125e-14
+ },
+ "mag_only_m64": {
+  "compl_err_median": 0.005830125746992126,
+  "compl_err_max": 0.7495078857587248,
+  "leak_max": 3.1769373052178674e-14
+ },
+ "mag_only_m128": {
+  "compl_err_median": 0.0017326170250579471,
+  "compl_err_max": 0.26767198045976204,
+  "leak_max": 5.0639885450541896e-14
+ },
+ "phase_only_m16": {
+  "compl_err_median": 0.0021678889204734663,
+  "compl_err_max": 0.017654054291897776,
+  "leak_max": 2.4801626498183564e-09
+ },
+ "phase_only_m32": {
+  "compl_err_median": 0.0005403402685922172,
+  "compl_err_max": 0.004381707132963927,
+  "leak_max": 2.6561317334400606e-09
+ },
+ "phase_only_m64": {
+  "compl_err_median": 0.00013498370603282756,
+  "compl_err_max": 0.0010934568173321887,
+  "leak_max": 2.739925531883823e-09
+ },
+ "phase_only_m128": {
+  "compl_err_median": 3.373960130546642e-05,
+  "compl_err_max": 0.00027324135688974114,
+  "leak_max": 2.7721565608471194e-09
+ }
+}

@@ -1,0 +1,1 @@
+{"dense": {"spearman_median": 0.6919256753413114, "spearman_mean": 0.6932693303360498}, "dense+conv3": {"spearman_median": 0.5953292633527129, "spearman_mean": 0.5839496479666474}, "dense+conv3+conv2": {"spearman_median": 0.5438408950163445, "spearman_mean": 0.5490118547037066}, "all": {"spearman_median": 0.5648856186163174, "spearman_mean": 0.5692983186336611}}

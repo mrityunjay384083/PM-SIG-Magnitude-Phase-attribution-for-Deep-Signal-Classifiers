@@ -1,0 +1,11 @@
+trained in 58s
+{'acc_relu': 0.733, 'acc_sp': 0.735, 'bayes_agree_relu': 0.9772727272727273, 'bayes_agree_sp': 0.9752066115702479, 'bayes_acc_draws': 0.74}
+s1 signal 0: I 5.186 sumJ 5.227 sumIH 1.831 t 98s
+s1 signal 5: I 3.589 sumJ 3.568 sumIH 1.493 t 216s
+s1 signal 10: I -0.201 sumJ -0.210 sumIH -0.186 t 413s
+s1 signal 15: I 0.181 sumJ 0.143 sumIH 0.058 t 527s
+s1 signal 20: I 0.017 sumJ -0.022 sumIH -0.223 t 648s
+s1 signal 25: I 1.433 sumJ 1.471 sumIH 0.775 t 760s
+s1 signal 30: I 3.513 sumJ 3.515 sumIH 1.781 t 876s
+s1 signal 35: I 4.393 sumJ 4.242 sumIH 1.682 t 987s
+done 1 1076 s

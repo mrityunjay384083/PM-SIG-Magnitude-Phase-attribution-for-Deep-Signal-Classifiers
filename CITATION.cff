@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PM-SIG: Magnitude-Phase Attribution and Interaction Matrices for Deep Signal Classifiers"
+abstract: >-
+  Code, trained models, and per-signal results for the letter "Magnitude-Phase
+  Attribution and Interaction Matrices for Deep Signal Classifiers" (submitted to
+  IEEE Signal Processing Letters). Relative to a phase-randomized surrogate, the
+  code splits a classifier's output change exactly into a magnitude effect, a phase
+  effect, and an interaction matrix over frequency pairs, and computes
+  phase-magnitude Shapley integrated gradients (PM-SIG).
+authors:
+  - family-names: Pathak
+    given-names: Abhay Kumar
+    affiliation: "Department of Computer Science, Institute of Science, Banaras Hindu University, Varanasi, India"
+    email: pathakabhay@bhu.ac.in
+  - family-names: Chaubey
+    given-names: Mrityunjay
+    affiliation: "School of Computer Science, UPES, Dehradun, India"
+    email: mrityunjay.chaubey@ddn.upes.ac.in
+version: "2.0.0"
+date-released: "2026-12-28"
+repository-code: "https://github.com/mrityunjay384083/PM-SIG-Magnitude-Phase-attribution-for-Deep-Signal-Classifiers"
+license: MIT
+keywords:
+  - explainable artificial intelligence
+  - feature attribution
+  - feature interaction
+  - Fourier phase
+  - integrated gradients
+  - Shapley value

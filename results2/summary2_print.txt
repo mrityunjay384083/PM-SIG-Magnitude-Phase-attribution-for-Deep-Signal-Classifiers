@@ -1,0 +1,30 @@
+== synthP  seeds=3 n=180
+  acc 1.000 bacc 1.000 | ps 0.505 mr 0.709 | CE 0.0010 | rho 0.415 inter 0.225 conflict 0.74 gap 0.121
+  ext pooled: {'pmsig': (0.59, 0.49, 0.67), 'mfirst': (0.63, 0.54, 0.7), 'pfirst': (0.55, 0.43, 0.65), 'cdig': (0.59, 0.5, 0.67), 'gxi': (0.4, 0.27, 0.52)}
+  ext 2x-strength: {'pmsig': 0.62, 'mfirst': 0.66, 'pfirst': 0.59, 'cdig': 0.65, 'gxi': 0.35}
+  diff CI: {'mfirst': (-0.08, -0.0), 'pfirst': (-0.04, 0.11), 'cdig': (-0.08, 0.06), 'gxi': (0.05, 0.3)}
+  del: {'pmsig': 17.36, 'mfirst': 17.34, 'pfirst': 16.3, 'cdig': 16.46, 'gxi': 10.37} morf pmsig/rand -6.36 2.11
+== synthM  seeds=3 n=180
+  acc 1.000 bacc 1.000 | ps 1.000 mr 0.499 | CE 0.0002 | rho 0.027 inter 0.026 conflict 0.51 gap 0.023
+  ext pooled: {'pmsig': (-0.15, -0.29, -0.01), 'mfirst': (-0.07, -0.21, 0.08), 'pfirst': (-0.1, -0.24, 0.04), 'cdig': (0.03, -0.12, 0.16), 'gxi': (-0.04, -0.18, 0.11)}
+  ext 2x-strength: {'pmsig': 0.01, 'mfirst': 0.06, 'pfirst': -0.03, 'cdig': 0.11, 'gxi': -0.03}
+  diff CI: {'mfirst': (-0.2, 0.03), 'pfirst': (-0.17, 0.09), 'cdig': (-0.32, -0.03), 'gxi': (-0.3, 0.08)}
+  del: {'pmsig': 10.04, 'mfirst': 9.97, 'pfirst': 9.91, 'cdig': 9.84, 'gxi': 7.74} morf pmsig/rand -0.27 5.2
+== ECG5000  seeds=3 n=180
+  acc 0.937 bacc 0.538 | ps 0.582 mr 0.731 | CE 0.0028 | rho 0.703 inter 0.365 conflict 0.24 gap 0.259
+  ext pooled: {'pmsig': (0.2, 0.03, 0.36), 'mfirst': (0.37, 0.22, 0.51), 'pfirst': (-0.09, -0.24, 0.06), 'cdig': (0.03, -0.14, 0.19), 'gxi': (0.04, -0.11, 0.19)}
+  ext 2x-strength: {'pmsig': 0.42, 'mfirst': 0.52, 'pfirst': -0.05, 'cdig': -0.04, 'gxi': 0.07}
+  diff CI: {'mfirst': (-0.28, -0.06), 'pfirst': (0.16, 0.41), 'cdig': (-0.0, 0.36), 'gxi': (-0.06, 0.36)}
+  del: {'pmsig': 9.39, 'mfirst': 9.86, 'pfirst': 7.39, 'cdig': 8.45, 'gxi': 1.42} morf pmsig/rand -4.19 0.23
+== bonn  seeds=3 n=180
+  acc 0.967 bacc 0.965 | ps 0.939 mr 0.396 | CE 0.0006 | rho 0.116 inter 0.105 conflict 0.43 gap 0.097
+  ext pooled: {'pmsig': (0.33, 0.2, 0.45), 'mfirst': (0.55, 0.44, 0.65), 'pfirst': (0.22, 0.08, 0.35), 'cdig': (0.61, 0.51, 0.69), 'gxi': (0.61, 0.51, 0.7)}
+  ext 2x-strength: {'pmsig': 0.4, 'mfirst': 0.56, 'pfirst': 0.23, 'cdig': 0.54, 'gxi': 0.47}
+  diff CI: {'mfirst': (-0.33, -0.11), 'pfirst': (-0.01, 0.25), 'cdig': (-0.41, -0.15), 'gxi': (-0.44, -0.14)}
+  del: {'pmsig': 8.98, 'mfirst': 9.32, 'pfirst': 7.27, 'cdig': 8.3, 'gxi': 5.49} morf pmsig/rand -3.65 0.95
+== GunPoint  seeds=3 n=180
+  acc 0.993 bacc 0.993 | ps 0.533 mr 0.520 | CE 0.0025 | rho 0.595 inter 0.855 conflict 0.08 gap 0.606
+  ext pooled: {'pmsig': (0.15, 0.01, 0.3), 'mfirst': (0.36, 0.22, 0.49), 'pfirst': (0.04, -0.11, 0.18), 'cdig': (-0.11, -0.27, 0.04), 'gxi': (-0.09, -0.23, 0.06)}
+  ext 2x-strength: {'pmsig': 0.2, 'mfirst': 0.32, 'pfirst': 0.02, 'cdig': 0.01, 'gxi': -0.03}
+  diff CI: {'mfirst': (-0.38, -0.04), 'pfirst': (-0.01, 0.25), 'cdig': (0.11, 0.43), 'gxi': (0.03, 0.46)}
+  del: {'pmsig': 3.91, 'mfirst': 3.54, 'pfirst': 2.25, 'cdig': 3.87, 'gxi': 0.55} morf pmsig/rand -0.61 0.75

@@ -1,0 +1,8 @@
+# Versions used for every result in the letter (Python 3.13, CPU only).
+jax==0.12.1
+jaxlib==0.12.1
+optax==0.2.9
+numpy==2.3.5
+scipy==1.17.1
+matplotlib==3.11.2
+sktime==1.3.0      # UCR loader for GunPoint (downloads the data on first use)

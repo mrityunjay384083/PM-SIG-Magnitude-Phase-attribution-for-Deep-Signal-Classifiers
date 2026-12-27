@@ -1,0 +1,12 @@
+{
+ "sum_weights_ih": 0.25000001451396836,
+ "bilinear_J_maxerr": 1.2952527547554616e-15,
+ "bilinear_sumJ_over_I": 0.9999999999999982,
+ "bilinear_sumIH_over_I": 0.5000000290279365,
+ "additive_T_J": 1.0,
+ "additive_T_IH": 1.0,
+ "additive_crosspair_J_max": 0.0,
+ "additive_T_rank1_of_marginals": 0.8524546471584273,
+ "additive_sumJ_over_I": 1.0012526140789062,
+ "additive_sumIH_over_I": 0.5849227174446926
+}
